@@ -16,4 +16,6 @@ __pycache__/
 
 .DS_Store
 
-/pytorch_evolution/.DS_Store
+/m1-pytorch_evolution/.DS_Store
+
+/model_trained_local
